@@ -1,0 +1,1 @@
+"""Volunteer Attendance application."""
